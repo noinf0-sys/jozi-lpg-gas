@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 420" role="img" aria-labelledby="title">
+<title>Jozi LPG Gas monochrome logo</title>
+<g transform="translate(25 10) scale(.76)">
+  <rect width="512" height="512" rx="88" fill="#111111"/>
+  <path d="M174 116h164v34h-18v24c39 17 62 48 62 94v117c0 34-27 61-61 61H191c-34 0-61-27-61-61V268c0-46 23-77 62-94v-24h-18z" fill="none" stroke="#ffffff" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M197 174h118" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round"/>
+  <path d="M257 351c-47-37-42-81-5-126 5 29 28 39 32 62 18-17 23-38 19-61 53 53 61 99 17 130-18 13-44 13-63-5z" fill="#ffffff"/>
+  <path d="M105 393c47 44 111 66 181 66 49 0 93-11 132-33" fill="none" stroke="#ffffff" stroke-width="19" stroke-linecap="round"/>
+</g>
+<text x="470" y="190" font-family="Arial, Helvetica, sans-serif" font-size="132" font-weight="900" letter-spacing="-5" fill="#111111">JOZI</text>
+<text x="470" y="310" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="900" letter-spacing="-3" fill="#111111">LPG GAS</text>
+<text x="478" y="365" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" letter-spacing="7" fill="#333333">GAS DELIVERY • JOHANNESBURG</text>
+</svg>
